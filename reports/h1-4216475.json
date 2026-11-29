@@ -1,0 +1,17 @@
+{
+  "h1Id": 4216475,
+  "title": "error based SQL injection on \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
+  "severity": "Critical",
+  "disclosedAt": "2026-11-25T12:23:43.376Z",
+  "weakness": null,
+  "cwe": {
+    "id": "SQL Injection"
+  },
+  "cveIds": [],
+  "teamHandle": "essity",
+  "teamName": "Essity",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4216475",
+  "vulnerabilityInformation": "A low-privilege authenticated user was able to inject SQL through the orderNo parameter of the order search endpoint. Error-based payloads returned database version, user, hostname, and table names, confirming the injection and enabling extraction of database contents.",
+  "fetchedAt": "2026-11-29T14:49:24.240581+00:00"
+}

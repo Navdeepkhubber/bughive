@@ -1,0 +1,19 @@
+{
+  "h1Id": 4228805,
+  "title": "SQL injection via includebanner array keys in zone-include.php",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-25T10:57:27.059Z",
+  "weakness": null,
+  "cwe": {
+    "id": "SQL Injection"
+  },
+  "cveIds": [
+    "CVE-2026-133210"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4228805",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-11-29T14:49:24.241018+00:00"
+}

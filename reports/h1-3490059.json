@@ -1,0 +1,17 @@
+{
+  "h1Id": 3490059,
+  "title": "Unicode RTLO character allowed in uploaded filenames leading to executable file upload and misleading UI handling in Nextcloud Notes",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-26T12:54:21.221Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Violation of Secure Design Principles"
+  },
+  "cveIds": [],
+  "teamHandle": "nextcloud",
+  "teamName": "Nextcloud",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3490059",
+  "vulnerabilityInformation": "A right-to-left override (U+202E) character was not removed from attachment filenames in the Notes app's Text attachment handling. This allowed an attacker to upload files whose displayed names were misleading, such as an executable disguised as a document. The character is now stripped from attachment names. Fixed in Nextcloud Server 32.0.7 and 33.0.1, and in Nextcloud Enterprise 29.0.16.13, 30.0.17.8 and 31.0.14.3.",
+  "fetchedAt": "2026-11-29T14:49:24.240337+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "h1Id": 4209444,
+  "title": "VAST XML injection can replace video playback tracking",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-25T10:57:45.066Z",
+  "weakness": null,
+  "cwe": {
+    "id": "XML Injection"
+  },
+  "cveIds": [
+    "CVE-2026-133206"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4209444",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-11-29T14:49:24.240727+00:00"
+}

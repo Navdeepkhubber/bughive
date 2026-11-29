@@ -1,0 +1,17 @@
+{
+  "h1Id": 4118627,
+  "title": "weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, even after token rotation, and can lock out the other owners",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-24T11:11:15.319Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "weblate",
+  "teamName": "Weblate",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4118627",
+  "vulnerabilityInformation": "A removed owner of a weblate.org customer account could regain ownership by requesting the donation page, even after the remaining owners rotated the activation token. The re-add path in the fosdem donation and customer lookup logic restored the creator's owner access without an invitation or consent, and the creator was then able to remove the other owners. The defect was reproduced on a local instance, and a fix that clears the stale creator reference was proposed.",
+  "fetchedAt": "2026-11-29T14:49:24.242328+00:00"
+}

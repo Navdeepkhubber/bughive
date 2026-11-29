@@ -1,0 +1,19 @@
+{
+  "h1Id": 3966705,
+  "title": "Default OAuth2 Credentials on SAP Commerce Cloud \u2014 Admin Token via Published Sample Secret (CVE-2026-44761)",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-24T09:59:27.008Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Use of Hard-coded Credentials"
+  },
+  "cveIds": [
+    "CVE-2026-44761"
+  ],
+  "teamHandle": "essity",
+  "teamName": "Essity",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3966705",
+  "vulnerabilityInformation": "A default OAuth2 client secret of \"secret,\" taken from SAP's publicly documented sample ImpEx scripts, was found still configured on two client accounts in a production SAP Commerce Cloud instance serving multiple storefronts. Using this secret, an unauthenticated party could obtain Bearer tokens with the highest administrative role, ROLE_ADMINGROUP, and access internal catalog data, including unpublished content. The issue was tracked as CVE-2026-44761 and was addressed by SAP in its July 2026 security note.",
+  "fetchedAt": "2026-11-29T14:49:24.242455+00:00"
+}

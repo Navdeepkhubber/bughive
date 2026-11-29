@@ -1,0 +1,19 @@
+{
+  "h1Id": 4059814,
+  "title": "crypto.randomUUID() and randomInt() entropy caches are saved into user-land startup snapshots and SEAs, so every process repeats the same values",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-22T14:44:31.499Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Use of Insufficiently Random Values"
+  },
+  "cveIds": [
+    "CVE-2026-106074"
+  ],
+  "teamHandle": "nodejs",
+  "teamName": "Node.js",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4059814",
+  "vulnerabilityInformation": "A flaw in Node.js crypto caused the internal entropy caches for crypto.randomUUID(), crypto.randomUUIDv7(), and crypto.randomInt() to be saved into user-land startup snapshots and single executable applications built with snapshot support. As a result, processes started from those snapshots returned identical values until the caches were refilled.",
+  "fetchedAt": "2026-11-29T14:49:24.243292+00:00"
+}

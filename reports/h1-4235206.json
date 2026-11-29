@@ -1,0 +1,19 @@
+{
+  "h1Id": 4235206,
+  "title": "Reflected XSS through the ct0 delivery parameter",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-25T10:55:48.002Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Cross-site Scripting (XSS) - Reflected"
+  },
+  "cveIds": [
+    "CVE-2026-133211"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4235206",
+  "vulnerabilityInformation": "A reflected cross-site scripting vulnerability was identified in the ct0 delivery parameter, which accepted any value beginning with an HTTP or HTTPS scheme and inserted it unescaped into the click URL. Exploitation required an active banner using the raw click URL macro. The parameter has been changed so that it is ignored unless it is a plain HTTP or HTTPS URL containing no characters that could break out of the banner markup.",
+  "fetchedAt": "2026-11-29T14:49:24.241828+00:00"
+}

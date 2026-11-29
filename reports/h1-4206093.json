@@ -1,0 +1,19 @@
+{
+  "h1Id": 4206093,
+  "title": "Cross-agency advertiser and website name disclosure in XLS reports",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-25T10:56:18.594Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Information Disclosure"
+  },
+  "cveIds": [
+    "CVE-2026-133205"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4206093",
+  "vulnerabilityInformation": "A cross-agency disclosure weakness in the Revive Adserver XLS reports was reported and resolved. Advertiser and website IDs submitted as report scope were not checked against the user's permitted entities, which allowed names from other agencies to appear in exported report headers. The fix validates scope IDs against the account's permitted selections across the affected reports.",
+  "fetchedAt": "2026-11-29T14:49:24.241301+00:00"
+}

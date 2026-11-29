@@ -1,0 +1,19 @@
+{
+  "h1Id": 4215622,
+  "title": "Unauthenticated cross-tracker variable injection can suppress conversions",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-25T10:56:13.377Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [
+    "CVE-2026-133203"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4215622",
+  "vulnerabilityInformation": "An unauthenticated variable-logging endpoint did not verify that a conversion belonged to the supplied tracker. Attackers could attach a variable from one tracker to another tracker's conversion, marking it as a duplicate and excluding it from reports. This has been resolved by verifying conversion ownership during logging and migration.",
+  "fetchedAt": "2026-11-29T14:49:24.241559+00:00"
+}

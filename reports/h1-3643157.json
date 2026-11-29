@@ -1,0 +1,17 @@
+{
+  "h1Id": 3643157,
+  "title": "Spatial functions perform 4-byte heap buffer over-reads on truncated WKB inputs",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-22T16:52:23.646Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Buffer Over-read"
+  },
+  "cveIds": [],
+  "teamHandle": "mariadb",
+  "teamName": "MariaDB",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3643157",
+  "vulnerabilityInformation": "A heap information disclosure vulnerability was identified in MariaDB's spatial functions. The functions num_geometries() and num_points() read four bytes from the input buffer without verifying sufficient data was present, so truncated WKB input caused out-of-bounds reads of adjacent heap memory. The leaked bytes were returned to the client, and on ASAN-instrumented builds the server crashed. The issue was attributed to missing bounds checks that the safe counterpart Gis_geometry_collection::num_geometries() already performs.",
+  "fetchedAt": "2026-11-29T14:49:24.242860+00:00"
+}

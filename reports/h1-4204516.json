@@ -1,0 +1,19 @@
+{
+  "h1Id": 4204516,
+  "title": "Cross-agency campaign and banner name disclosure in zone linking",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-25T10:56:15.810Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Insecure Direct Object Reference (IDOR)"
+  },
+  "cveIds": [
+    "CVE-2026-133204"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4204516",
+  "vulnerabilityInformation": "A cross-agency disclosure issue was reported in the zone-linking page, where campaign and banner dropdowns did not restrict options to the zone owner's agency. As a result, names and IDs of another agency's campaigns and banners could be viewed. The issue was read-only, and it was resolved by filtering the dropdowns to include the zone owner's agency while preserving existing banner type and size restrictions.",
+  "fetchedAt": "2026-11-29T14:49:24.241424+00:00"
+}

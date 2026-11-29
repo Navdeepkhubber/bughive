@@ -1,0 +1,19 @@
+{
+  "h1Id": 4193662,
+  "title": "Formula injection via entity names in XLS reports",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-25T10:56:20.834Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Code Injection"
+  },
+  "cveIds": [
+    "CVE-2026-133207"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4193662",
+  "vulnerabilityInformation": "A formula injection vulnerability was identified in the XLS report exports of Revive Adserver. Entity names containing spreadsheet formulas were written into reports as executable cells, so opening an affected file could evaluate those formulas and alter the displayed report contents. The issue bypassed a prior fix that had only covered tracker-variable values. The shared report writer was corrected so that ordinary text, including entity names, is written as literal string cells, and formula or hyperlink cells now require explicit opt-in.",
+  "fetchedAt": "2026-11-29T14:49:24.241166+00:00"
+}

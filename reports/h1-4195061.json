@@ -1,0 +1,19 @@
+{
+  "h1Id": 4195061,
+  "title": "Reflected XSS through delivery macro re-injection",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-25T10:56:11.216Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Cross-site Scripting (XSS) - Reflected"
+  },
+  "cveIds": [
+    "CVE-2026-133208"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4195061",
+  "vulnerabilityInformation": "A reflected cross-site scripting vulnerability was found in the ad-delivery engine's macro re-injection behavior. An unauthenticated attacker could craft a delivery request that caused attacker-supplied markup to be inserted unescaped into generated banner output, allowing JavaScript execution in the delivery origin. The issue was resolved by URL-encoding source values in impression beacon URLs, restricting request-supplied targets to ASCII letters, digits, and underscores, and performing macro replacement in a single pass.",
+  "fetchedAt": "2026-11-29T14:49:24.241680+00:00"
+}

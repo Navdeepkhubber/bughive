@@ -1,0 +1,17 @@
+{
+  "h1Id": 4172841,
+  "title": "Sensitive Access Tokens Logged in Server Log Files",
+  "severity": "High",
+  "disclosedAt": "2026-11-24T18:27:46.998Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Information Disclosure"
+  },
+  "cveIds": [],
+  "teamHandle": "ibm",
+  "teamName": "IBM",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4172841",
+  "vulnerabilityInformation": "Sensitive access tokens were found being written to server log files. The issue was reported to IBM, analyzed, and remediated.",
+  "fetchedAt": "2026-11-29T14:49:24.242086+00:00"
+}

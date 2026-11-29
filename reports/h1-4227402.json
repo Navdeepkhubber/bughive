@@ -1,0 +1,17 @@
+{
+  "h1Id": 4227402,
+  "title": "Multiple Vulnerabilities in curl/libcurl URL Parser (RFC3986 Compliance Issues)",
+  "severity": "Critical",
+  "disclosedAt": "2026-11-22T15:20:23.504Z",
+  "weakness": null,
+  "cwe": null,
+  "cveIds": [
+    "CVE-2026-8926"
+  ],
+  "teamHandle": "curl",
+  "teamName": "curl",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4227402",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-11-29T14:49:24.242990+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "h1Id": 3891423,
+  "title": "Python Sandbox Escape in AWS MCP Server `run_script`",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-24T21:32:18.445Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
+  },
+  "cveIds": [],
+  "teamHandle": "aws_vdp",
+  "teamName": "AWS VDP",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3891423",
+  "vulnerabilityInformation": "A sandbox escape in the AWS MCP Server's aws___run_script tool was reported. Crafted Python using match/case class patterns bypassed the static AST validator, which does not inspect implicit attribute lookups, and abused a runtime type proxy that exposed a mutable function type. This allowed arbitrary command execution inside the Lambda sandbox, filesystem reads, disclosure of sandbox source code, and disclosure of the Lambda execution role credentials.",
+  "fetchedAt": "2026-11-29T14:49:24.241959+00:00"
+}

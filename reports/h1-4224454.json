@@ -1,0 +1,17 @@
+{
+  "h1Id": 4224454,
+  "title": "Use-after-free read of the CURLOPT_RESOLVE list after curl_easy_reset()",
+  "severity": "High",
+  "disclosedAt": "2026-11-22T15:20:11.814Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Use After Free"
+  },
+  "cveIds": [],
+  "teamHandle": "curl",
+  "teamName": "curl",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4224454",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-11-29T14:49:24.243111+00:00"
+}

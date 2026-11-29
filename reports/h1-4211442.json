@@ -1,0 +1,19 @@
+{
+  "h1Id": 4211442,
+  "title": "Cross-advertiser tracker association exposes tracker metadata",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-25T10:57:36.227Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [
+    "CVE-2026-133202"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4211442",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-11-29T14:49:24.240884+00:00"
+}

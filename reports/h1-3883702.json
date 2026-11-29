@@ -1,0 +1,17 @@
+{
+  "h1Id": 3883702,
+  "title": "DNS Rebinding Enables Unauthorized MCP Tool Access",
+  "severity": "Critical",
+  "disclosedAt": "2026-11-24T18:18:42.260Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Authentication - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "ibm",
+  "teamName": "IBM",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3883702",
+  "vulnerabilityInformation": "A DNS rebinding vulnerability enabling unauthorized access to MCP tools was reported, analyzed, and remediated.",
+  "fetchedAt": "2026-11-29T14:49:24.242211+00:00"
+}

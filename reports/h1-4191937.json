@@ -1,0 +1,17 @@
+{
+  "h1Id": 4191937,
+  "title": "IDOR: private \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 post comments can be read and written by any authenticated user",
+  "severity": "High",
+  "disclosedAt": "2026-11-23T09:45:17.504Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Insecure Direct Object Reference (IDOR)"
+  },
+  "cveIds": [],
+  "teamHandle": "essity",
+  "teamName": "Essity",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4191937",
+  "vulnerabilityInformation": "A private post's comments were readable and writable by unauthorized authenticated users. The post itself correctly returned a not-found response to other users, but the comment-read and comment-write endpoints did not verify access to the parent post. As a result, comment content could be retrieved and new comments could be inserted into private threads.",
+  "fetchedAt": "2026-11-29T14:49:24.242715+00:00"
+}
