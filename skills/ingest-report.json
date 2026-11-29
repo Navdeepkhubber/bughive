@@ -708,8 +708,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "docs/SKILL-FORMAT.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {
@@ -720,8 +720,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "router/SKILL.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {
@@ -732,8 +732,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "skills/discipline/domain-scoped-hunting/SKILL.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {
@@ -744,8 +744,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "skills/hunting/api-security/SKILL.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {
@@ -761,8 +761,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "skills/hunting/business-logic-hunter/SKILL.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {
@@ -773,8 +773,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "skills/hunting/web2-vuln-classes/SKILL.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {
@@ -785,8 +785,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "skills/recon/web2-recon/SKILL.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {
@@ -797,8 +797,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "skills/reporting/attack-path-builder/SKILL.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {
@@ -809,8 +809,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "skills/reporting/report-writing/SKILL.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {
@@ -821,8 +821,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "skills/understand/application-archetypes/SKILL.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {
@@ -833,8 +833,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "skills/understand/application-model-builder/SKILL.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {
@@ -845,8 +845,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "skills/validation/false-positive-killer/SKILL.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {
@@ -857,8 +857,8 @@
       "source_repo": "Aetherdz/huntpack",
       "source_path": "skills/validation/triage-validation/SKILL.md",
       "fetched": "2026-11-15T13:14:41.230240+00:00",
-      "source_author": "Aether-DZ",
-      "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+      "source_author": "Arthur",
+      "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
       "source_license": "MIT"
     },
     {

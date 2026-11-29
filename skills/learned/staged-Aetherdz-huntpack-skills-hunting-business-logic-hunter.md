@@ -16,7 +16,7 @@ Unverified output stays unverified. Confirmed means a saved exchange or a verifi
 ## Example
 The local fixture returns a different saved response for the probe than for the baseline.
 
-<!-- provenance: {"id":"learned/staged-Aetherdz-huntpack-skills-hunting-business-logic-hunter","class":"business-logic","classes":["business-logic"],"mode":"permissive-copy","source_repo":"Aetherdz/huntpack","source_path":"skills/hunting/business-logic-hunter/SKILL.md","source_author":"Aether-DZ","source_license":"MIT","source_commit":"f22ff6d30db803591ecad9eb91c619ddfadbbc9a","fetched":"2026-11-15T13:14:41.230240+00:00","staged":"Aetherdz-huntpack-skills-hunting-business-logic-hunter.staged.md"} -->
+<!-- provenance: {"id":"learned/staged-Aetherdz-huntpack-skills-hunting-business-logic-hunter","class":"business-logic","classes":["business-logic"],"mode":"permissive-copy","source_repo":"Aetherdz/huntpack","source_path":"skills/hunting/business-logic-hunter/SKILL.md","source_author":"Arthur","source_license":"MIT","source_commit":"19ca5fe8c782502fcde375609ab3b04de36346fc","fetched":"2026-11-15T13:14:41.230240+00:00","staged":"Aetherdz-huntpack-skills-hunting-business-logic-hunter.staged.md"} -->
 
 ## Provenance
 ```json
@@ -29,16 +29,16 @@ The local fixture returns a different saved response for the probe than for the 
   "mode": "permissive-copy",
   "source_repo": "Aetherdz/huntpack",
   "source_path": "skills/hunting/business-logic-hunter/SKILL.md",
-  "source_author": "Aether-DZ",
+  "source_author": "Arthur",
   "source_license": "MIT",
-  "source_commit": "f22ff6d30db803591ecad9eb91c619ddfadbbc9a",
+  "source_commit": "19ca5fe8c782502fcde375609ab3b04de36346fc",
   "fetched": "2026-11-15T13:14:41.230240+00:00",
   "staged": "Aetherdz-huntpack-skills-hunting-business-logic-hunter.staged.md"
 }
 ```
 
 ## Source text
-License MIT. Copyright remains with Aether-DZ (Aetherdz/huntpack).
+License MIT. Copyright remains with Arthur (Aetherdz/huntpack).
 
 ---
 name: business-logic-hunter
