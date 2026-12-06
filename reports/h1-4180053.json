@@ -1,0 +1,17 @@
+{
+  "h1Id": 4180053,
+  "title": "GHSA-rw5f incomplete fix: solidus_admin address save lets user managers set an admin's password",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-04T00:18:16.412Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Incorrect Authorization"
+  },
+  "cveIds": [],
+  "teamHandle": "solidus",
+  "teamName": "Solidus",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4180053",
+  "vulnerabilityInformation": "A vulnerability was identified in solidus_admin's address-save action (PUT /admin/users/:id/update_addresses). The action permitted password fields without checking the update_password permission that the legacy admin and users API enforce. Staff granted update_addresses could therefore set a role-holder's password, including an administrator's, and take over that account. The shipped UserManagement permission set was not affected, since it does not grant update_addresses. A suggested fix applies the same update_password guard used elsewhere.",
+  "fetchedAt": "2026-12-06T14:56:27.175640+00:00"
+}

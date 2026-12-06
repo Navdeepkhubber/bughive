@@ -1,0 +1,15 @@
+{
+  "h1Id": 4260460,
+  "title": "CRLF injection in the XOAUTH2 bearer token allows HTTP header injection and HTTP/1.1 request splitting",
+  "severity": "High",
+  "disclosedAt": "2026-12-02T13:13:42.185Z",
+  "weakness": null,
+  "cwe": null,
+  "cveIds": [],
+  "teamHandle": "curl",
+  "teamName": "curl",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4260460",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-12-06T14:56:27.176102+00:00"
+}

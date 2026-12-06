@@ -1,0 +1,19 @@
+{
+  "h1Id": 4237284,
+  "title": "CVE-2026-125702: failed redirect another protocol upload UAF",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-30T16:09:48.730Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Use After Free"
+  },
+  "cveIds": [
+    "CVE-2026-125702"
+  ],
+  "teamHandle": "curl",
+  "teamName": "curl",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4237284",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-12-06T14:56:27.176328+00:00"
+}

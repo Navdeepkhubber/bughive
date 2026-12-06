@@ -1,0 +1,17 @@
+{
+  "h1Id": 3794259,
+  "title": "Unauthenticated .NET SOAP services on www.\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 expose a hidden B2B distributor directory and global download analytics",
+  "severity": "High",
+  "disclosedAt": "2026-12-03T08:24:16.581Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Missing Authentication for Critical Function"
+  },
+  "cveIds": [],
+  "teamHandle": "essity",
+  "teamName": "Essity",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3794259",
+  "vulnerabilityInformation": "Unauthenticated access was found to .NET SOAP services on a production website, which returned a distributor directory containing business contact details despite the feature being disabled in the UI. Global download analytics across multiple markets and internal infrastructure details were also exposed through the same anonymous surface.",
+  "fetchedAt": "2026-12-06T14:56:27.175894+00:00"
+}

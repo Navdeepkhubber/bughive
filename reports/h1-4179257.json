@@ -1,0 +1,17 @@
+{
+  "h1Id": 4179257,
+  "title": " Incomplete fix for GHSA-r9gh-7v7c-6g4j: guests still buy any variant at a cheaper price via the cart",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-04T00:18:02.571Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Business Logic Errors"
+  },
+  "cveIds": [],
+  "teamHandle": "solidus",
+  "teamName": "Solidus",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4179257",
+  "vulnerabilityInformation": "A storefront checkout flaw in Solidus allowed guests to buy an expensive variant at a cheaper variant's price by adding a variant_id parameter to the cart update request. The original fix, which addressed only the API controller, left the default storefront path open, and this incomplete fix was documented and validated across multiple Solidus versions.",
+  "fetchedAt": "2026-12-06T14:56:27.175689+00:00"
+}

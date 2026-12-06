@@ -1,0 +1,15 @@
+{
+  "h1Id": 4089063,
+  "title": "Dot-segment request canonicalization crosses cache route identity",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-02T13:28:16.265Z",
+  "weakness": null,
+  "cwe": null,
+  "cveIds": [],
+  "teamHandle": "django",
+  "teamName": "Django",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4089063",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-12-06T14:56:27.176053+00:00"
+}

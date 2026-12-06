@@ -1,0 +1,17 @@
+{
+  "h1Id": 3986667,
+  "title": "Stored XSS in TYPO3 femanager backend via unsanitized registration fields on \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-03T07:41:58.483Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Cross-site Scripting (XSS) - Stored"
+  },
+  "cveIds": [],
+  "teamHandle": "essity",
+  "teamName": "Essity",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3986667",
+  "vulnerabilityInformation": "A stored cross-site scripting vulnerability was identified in the femanager registration form of a TYPO3 site. Unsanitized free-text fields submitted during registration were stored and later rendered in the backend review module without output encoding. Script injected through these fields was executed in the authenticated session of a backend user reviewing pending registrations, confirmed through an out-of-band callback. The issue was addressed by recommending an upgrade to a patched femanager version and applying context-appropriate output encoding to all user-supplied fields.",
+  "fetchedAt": "2026-12-06T14:56:27.176003+00:00"
+}

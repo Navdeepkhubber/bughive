@@ -1,0 +1,17 @@
+{
+  "h1Id": 3757841,
+  "title": "POST /v1/hooks (api.v0.dev) \u2014 SSRF protection bypass via DNS rebinding allows outbound requests to cloud IMDS (GCP/AWS)",
+  "severity": "Critical",
+  "disclosedAt": "2026-12-06T14:03:40.653Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Server-Side Request Forgery (SSRF)"
+  },
+  "cveIds": [],
+  "teamHandle": "vercel",
+  "teamName": "Vercel",
+  "bountyAmount": 4100,
+  "reportUrl": "https://hackerone.com/reports/3757841",
+  "vulnerabilityInformation": "A server-side request forgery (SSRF) vulnerability was identified in the webhook registration endpoint of the v0.dev API. The existing SSRF protection validated only literal IP addresses and did not resolve hostnames, so it was bypassed using public DNS rebinding services and a cloud metadata hostname. Hooks targeting these internal addresses were accepted, and creating a chat that triggered them produced a consistent timing delay, indicating that the server initiated outbound TCP connections to internal endpoints. The issue was reported as a private bug bounty submission, and the recommended remediation involved resolving and re-validating hostnames at registration and delivery time.",
+  "fetchedAt": "2026-12-06T14:56:27.175052+00:00"
+}

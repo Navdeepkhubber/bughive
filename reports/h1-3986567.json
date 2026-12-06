@@ -1,0 +1,19 @@
+{
+  "h1Id": 3986567,
+  "title": "Authentication Bypass via CVE-2023-45023 in TYPO3 femanager on \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-03T07:44:44.243Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Missing Authorization"
+  },
+  "cveIds": [
+    "CVE-2023-45023"
+  ],
+  "teamHandle": "essity",
+  "teamName": "Essity",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3986567",
+  "vulnerabilityInformation": "A vulnerability was identified in the TYPO3 femanager extension deployed on the target site, tracked as CVE-2023-45023. The email-confirmation endpoint trusted a user-supplied status parameter without verifying administrator authorization, allowing an unauthenticated user to change the status from user confirmation to admin confirmation. This bypassed the manual administrator approval process and granted access to partner-only content and ordering functionality. The issue was remediated by upgrading the extension to version 7.2.2 or later.",
+  "fetchedAt": "2026-12-06T14:56:27.175950+00:00"
+}

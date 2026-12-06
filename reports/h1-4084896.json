@@ -1,0 +1,17 @@
+{
+  "h1Id": 4084896,
+  "title": "user_saml: the WebDAV entry point primes an environment-variable SSO session without the group user filter that the login path enforces",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-05T15:48:00.661Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "nextcloud",
+  "teamName": "Nextcloud",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4084896",
+  "vulnerabilityInformation": "A vulnerability was reported in the user_saml app's environment-variable SSO mode, where the group user filter administrators configure to restrict login is enforced on the standard login path but not on the WebDAV entry point. The DavPlugin primes the user session from the front web server's identity without invoking the filter, so a principal rejected by the filter could obtain a logged-in session and access the account's files, calendars, and address books. The issue was reported as requiring an environment-variable provider type and at least one group filter setting to be exploitable, and the report stated that authentication through the front web server's SSO layer and an existing target account were still needed.",
+  "fetchedAt": "2026-12-06T14:56:27.175319+00:00"
+}

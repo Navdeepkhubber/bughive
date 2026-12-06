@@ -1,0 +1,17 @@
+{
+  "h1Id": 3883762,
+  "title": "DNS rebinding vulnerability allows browser-based control of database management tools",
+  "severity": "Critical",
+  "disclosedAt": "2026-12-01T16:02:41.452Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Authentication - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "ibm",
+  "teamName": "IBM",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3883762",
+  "vulnerabilityInformation": "A DNS rebinding vulnerability, which allowed browser-based control of database management tools, was reported to IBM, analyzed, and remediated.",
+  "fetchedAt": "2026-12-06T14:56:27.176264+00:00"
+}

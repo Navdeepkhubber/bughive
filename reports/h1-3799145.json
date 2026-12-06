@@ -1,0 +1,17 @@
+{
+  "h1Id": 3799145,
+  "title": "JSON.parse() silently returns wrong object keys; one parse corrupts later parses in the same isolate",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-03T16:56:07.730Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Modification of Assumed-Immutable Data (MAID)"
+  },
+  "cveIds": [],
+  "teamHandle": "nodejs",
+  "teamName": "Node.js",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3799145",
+  "vulnerabilityInformation": "A key-parsing defect in the V8 engine bundled with Node.js 24 and later caused JSON.parse() to return objects whose property keys differed from the input, without raising an error. The fault stemmed from a regression that matched cached hidden-class transitions using incorrect bytes for keys containing backslash escapes. Because these transitions were cached process-wide, one parse could corrupt the keys returned by later, unrelated parses within the same isolate, leading to silent property loss and bypassed key-based checks. The issue was reproduced on affected builds and not on Node.js 20 or 22.",
+  "fetchedAt": "2026-12-06T14:56:27.175795+00:00"
+}

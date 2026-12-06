@@ -1,0 +1,19 @@
+{
+  "h1Id": 4047639,
+  "title": "Nextcloud 35.0.0: CVE-2026-45281 calendar takeover is still reachable \u2014 the legacy CalDAV/CardDAV endpoints use Sabre's ACL-less principal collection",
+  "severity": "High",
+  "disclosedAt": "2026-12-05T15:47:50.810Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Insecure Direct Object Reference (IDOR)"
+  },
+  "cveIds": [
+    "CVE-2026-45281"
+  ],
+  "teamHandle": "nextcloud",
+  "teamName": "Nextcloud",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4047639",
+  "vulnerabilityInformation": "A vulnerability was reported in Nextcloud 35.0.0 where the fix for CVE-2026-45281 did not cover the legacy CalDAV and CardDAV endpoints. Those endpoints still used upstream Sabre's principal collection, which lacks an access control implementation. As a result, any authenticated account could modify group membership on another account's calendar proxy principal, allowing unauthorized read and write access to that account's calendars. The report rated the issue High severity (CVSS 8.1).",
+  "fetchedAt": "2026-12-06T14:56:27.175400+00:00"
+}

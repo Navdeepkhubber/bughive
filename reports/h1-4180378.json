@@ -1,0 +1,17 @@
+{
+  "h1Id": 4180378,
+  "title": "Bulk Entitlement Management Vulnerability",
+  "severity": "Critical",
+  "disclosedAt": "2026-12-03T19:12:01.275Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "ibm",
+  "teamName": "IBM",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4180378",
+  "vulnerabilityInformation": "A Bulk Entitlement Management vulnerability was reported to IBM by an external researcher, analyzed, and remediated.",
+  "fetchedAt": "2026-12-06T14:56:27.175746+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "h1Id": 4045198,
+  "title": "nextcloud/mail: avatars endpoint resolves any address to a local account id with user enumeration off (incomplete CVE-2026-61545 fix)",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-05T15:47:38.872Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Privacy Violation"
+  },
+  "cveIds": [
+    "CVE-2026-61545",
+    "CVE-2026-45286",
+    "CVE-2025-66510"
+  ],
+  "teamHandle": "nextcloud",
+  "teamName": "Nextcloud",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4045198",
+  "vulnerabilityInformation": "A vulnerability in the Nextcloud Mail app's avatars endpoint was reported, in which an authenticated user could resolve an e-mail address to the associated local account identifier even when the administrator had disabled user enumeration. The endpoint returned different responses for existing and non-existing accounts, creating an existence oracle. The issue was reported to be incomplete relative to a previously fixed related vulnerability, as one method in the contacts integration class lacked the enumeration restrictions applied to the other code paths.",
+  "fetchedAt": "2026-12-06T14:56:27.175464+00:00"
+}

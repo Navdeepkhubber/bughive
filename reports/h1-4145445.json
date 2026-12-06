@@ -1,0 +1,15 @@
+{
+  "h1Id": 4145445,
+  "title": "Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org",
+  "severity": "High",
+  "disclosedAt": "2026-12-03T09:31:47.717Z",
+  "weakness": null,
+  "cwe": null,
+  "cveIds": [],
+  "teamHandle": "wordpress",
+  "teamName": "WordPress",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4145445",
+  "vulnerabilityInformation": "An unauthenticated read endpoint (o2_read) on make.wordpress.org accepted attacker-controlled query variables and passed them to WP_Query. Setting suppress_filters disabled the 24-hour recency limit, which allowed trashed and previously drafted posts, including full content, to be retrieved without authentication. The issue was confirmed on a production build that lacked the upstream fix.",
+  "fetchedAt": "2026-12-06T14:56:27.175843+00:00"
+}

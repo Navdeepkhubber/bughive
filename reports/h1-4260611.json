@@ -1,0 +1,17 @@
+{
+  "h1Id": 4260611,
+  "title": "Quadratic-time parsing of an FTP PASV reply can stall curl",
+  "severity": "High",
+  "disclosedAt": "2026-12-02T13:13:10.542Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Uncontrolled Resource Consumption"
+  },
+  "cveIds": [],
+  "teamHandle": "curl",
+  "teamName": "curl",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4260611",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-12-06T14:56:27.176153+00:00"
+}

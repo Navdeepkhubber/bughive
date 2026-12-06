@@ -1,0 +1,17 @@
+{
+  "h1Id": 4162843,
+  "title": "Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `\"glossary.edit\"`",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-02T09:50:18.145Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "weblate",
+  "teamName": "Weblate",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4162843",
+  "vulnerabilityInformation": "An authorization inconsistency in Weblate allowed an authenticated user with source.edit permission, but without glossary.edit permission, to modify the terminology flag on glossary units via the source context endpoint, while the dedicated flag-editing path correctly rejected the same change with HTTP 403. The issue was reproduced on a development revision and confirmed by persisted metadata changes, though the intended policy regarding glossary flag permissions remains unclear.",
+  "fetchedAt": "2026-12-06T14:56:27.176202+00:00"
+}

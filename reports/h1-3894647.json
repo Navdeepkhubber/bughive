@@ -1,0 +1,17 @@
+{
+  "h1Id": 3894647,
+  "title": "Tokenless GET request releases held private messages and applies mailbox rules",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-04T15:14:28.255Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Cross-Site Request Forgery (CSRF)"
+  },
+  "cveIds": [],
+  "teamHandle": "phpbb",
+  "teamName": "phpBB",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3894647",
+  "vulnerabilityInformation": "A GET request to the UCP private-message view with the release parameter set to 1 was found to release all held private messages for the authenticated user and apply their mailbox rules, without any CSRF token, link hash, or confirmation check. This allowed a third-party site to trigger the action via a top-level navigation, causing held messages to be moved, marked, or deleted without the user's consent.",
+  "fetchedAt": "2026-12-06T14:56:27.175587+00:00"
+}

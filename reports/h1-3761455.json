@@ -1,0 +1,17 @@
+{
+  "h1Id": 3761455,
+  "title": "Stord HTML Injection in Contact Form",
+  "severity": "Medium",
+  "disclosedAt": "2026-11-30T10:09:54.078Z",
+  "weakness": null,
+  "cwe": {
+    "id": "XSS Targeting HTML Attributes"
+  },
+  "cveIds": [],
+  "teamHandle": "essity",
+  "teamName": "Essity",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3761455",
+  "vulnerabilityInformation": "A HTML injection vulnerability was identified in the contact form's First Name field. User-supplied input was not sanitized or encoded before being embedded in the HTML body of a confirmation email, allowing arbitrary HTML to be rendered in the recipient's email client.",
+  "fetchedAt": "2026-12-06T14:56:27.176380+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "h1Id": 4032763,
+  "title": "Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link)",
+  "severity": "High",
+  "disclosedAt": "2026-12-05T13:07:46.654Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "wordpress",
+  "teamName": "WordPress",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4032763",
+  "vulnerabilityInformation": "A vulnerability was found in GatherPress 0.35.3 where the online meeting URL for published events was exposed to unauthenticated users. The gated REST field correctly withheld the link, but the raw meta key gatherpress_online_event_link was registered with show_in_rest enabled, which allowed anyone able to read the public event to retrieve the full meeting URL without logging in or RSVPing.",
+  "fetchedAt": "2026-12-06T14:56:27.175532+00:00"
+}
