@@ -1,0 +1,19 @@
+{
+  "h1Id": 4150886,
+  "title": "HTTPS: a zero-length TLS write re-enters `llhttp_execute()`, and the server copies its own heap into the request body",
+  "severity": "High",
+  "disclosedAt": "2026-12-12T11:25:19.064Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Use After Free"
+  },
+  "cveIds": [
+    "CVE-2026-123864"
+  ],
+  "teamHandle": "nodejs",
+  "teamName": "Node.js",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4150886",
+  "vulnerabilityInformation": "A flaw in Node.js TLS hostname handling was discovered in which a zero-length TLS write caused re-entry into llhttp_execute(), allowing the server's heap contents to be copied into the request body. The issue was reported to affect Node.js 22.x, 24.x, and 26.x.",
+  "fetchedAt": "2026-12-13T20:40:55.234260+00:00"
+}

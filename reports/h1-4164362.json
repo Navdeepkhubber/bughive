@@ -1,0 +1,19 @@
+{
+  "h1Id": 4164362,
+  "title": "Remote unauthenticated HTTP/2 heap-buffer-overflow in session.altsvc() with a long origin - github.com/nodejs/node",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-12T11:24:22.551Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Heap Overflow"
+  },
+  "cveIds": [
+    "CVE-2026-123828"
+  ],
+  "teamHandle": "nodejs",
+  "teamName": "Node.js",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4164362",
+  "vulnerabilityInformation": "A heap-buffer-overflow vulnerability in the HTTP/2 handling of Node.js was reported, triggered when session.altsvc() was called with a long origin value. The flaw was exploitable remotely without authentication. It affected Node.js versions 24.x and 26.x.",
+  "fetchedAt": "2026-12-13T20:40:55.234374+00:00"
+}

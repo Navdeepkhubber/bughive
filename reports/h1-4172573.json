@@ -1,0 +1,17 @@
+{
+  "h1Id": 4172573,
+  "title": "In-Game Overlay UI Displays Spoofed Names in Received Game Invites",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-09T15:42:20.321Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Insecure Direct Object Reference (IDOR)"
+  },
+  "cveIds": [],
+  "teamHandle": "rockstargames",
+  "teamName": "Rockstar Games",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4172573",
+  "vulnerabilityInformation": "A vulnerability was reported that allowed in-game overlay invites sent to friends and recent players to display spoofed usernames. A proof of concept was provided to demonstrate the issue. The problem was resolved by implementing receiver-side validation to verify that the claimed username is correct.",
+  "fetchedAt": "2026-12-13T20:40:55.234535+00:00"
+}

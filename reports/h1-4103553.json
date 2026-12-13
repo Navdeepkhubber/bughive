@@ -1,0 +1,19 @@
+{
+  "h1Id": 4103553,
+  "title": "CA-only SNI client-CA overrides fail open to the default CA, bypassing per-host mTLS authorization",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-12T11:25:38.642Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Certificate Validation"
+  },
+  "cveIds": [
+    "CVE-2026-123867"
+  ],
+  "teamHandle": "nodejs",
+  "teamName": "Node.js",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4103553",
+  "vulnerabilityInformation": "A flaw in Node.js TLS hostname handling caused CA-only SNI client-CA overrides to fall back to the default CA, bypassing per-host mTLS authorization. The issue affected Node.js 22.x, 24.x, and 26.x.",
+  "fetchedAt": "2026-12-13T20:40:55.234155+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "h1Id": 4150891,
+  "title": "HTTP/2: use-after-free of `Http2Stream` when a `respondWithFile()` stream is reset during a pending write",
+  "severity": "High",
+  "disclosedAt": "2026-12-12T11:26:20.698Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Use After Free"
+  },
+  "cveIds": [
+    "CVE-2026-123874"
+  ],
+  "teamHandle": "nodejs",
+  "teamName": "Node.js",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4150891",
+  "vulnerabilityInformation": "A use-after-free vulnerability in Node.js HTTP/2 handling was reported. It occurred when an HTTP/2 stream using respondWithFile() was reset during a pending write, and it affected Node.js 24.x and 26.x.",
+  "fetchedAt": "2026-12-13T20:40:55.233925+00:00"
+}

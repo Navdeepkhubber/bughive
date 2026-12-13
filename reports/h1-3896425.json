@@ -1,0 +1,19 @@
+{
+  "h1Id": 3896425,
+  "title": "TLS 1.2 renegotiation allows clients to change servername unilaterally to bypass client certificate authentication",
+  "severity": "High",
+  "disclosedAt": "2026-12-12T11:26:07.652Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Authentication - Generic"
+  },
+  "cveIds": [
+    "CVE-2026-123872"
+  ],
+  "teamHandle": "nodejs",
+  "teamName": "Node.js",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3896425",
+  "vulnerabilityInformation": "A flaw in Node.js TLS hostname handling was discovered that allowed TLS 1.2 renegotiation to change the servername unilaterally, enabling clients to bypass client certificate authentication. The issue affected Node.js 22.x, 24.x, and 26.x.",
+  "fetchedAt": "2026-12-13T20:40:55.233986+00:00"
+}

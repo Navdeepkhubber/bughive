@@ -1,0 +1,19 @@
+{
+  "h1Id": 4089663,
+  "title": "HTTP/2 inbound DATA queued on an undrained stream is charged to no session budget, so maxSessionMemory neither bounds it nor refuses new streams",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-12T11:25:53.159Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Uncontrolled Resource Consumption"
+  },
+  "cveIds": [
+    "CVE-2026-123868"
+  ],
+  "teamHandle": "nodejs",
+  "teamName": "Node.js",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4089663",
+  "vulnerabilityInformation": "A flaw was found in Node.js HTTP/2 handling, where inbound DATA queued on an undrained stream was not charged to any session budget. As a result, maxSessionMemory neither bounded that data nor refused new streams. This affected Node.js 24.x and 26.x.",
+  "fetchedAt": "2026-12-13T20:40:55.234104+00:00"
+}

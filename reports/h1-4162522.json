@@ -1,0 +1,17 @@
+{
+  "h1Id": 4162522,
+  "title": "Restricted Component Repository Configuration Disclosed Through Linked Component API",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-07T03:18:46.842Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "weblate",
+  "teamName": "Weblate",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4162522",
+  "vulnerabilityInformation": "A restricted linked component's repository configuration was disclosed through a parent component's API response. The parent component's serializer copied repository settings from the linked target component but checked the view permission only against the parent. As a result, a user with access to the parent but not the restricted target could retrieve the target's repository settings, which were not exposed through the target's direct API endpoint.",
+  "fetchedAt": "2026-12-13T20:40:55.234689+00:00"
+}

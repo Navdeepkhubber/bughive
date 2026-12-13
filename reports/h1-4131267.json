@@ -1,0 +1,19 @@
+{
+  "h1Id": 4131267,
+  "title": "HTTP/2 sessions never clean up if a protocol error is triggered during connection shutdown",
+  "severity": "High",
+  "disclosedAt": "2026-12-12T11:25:22.783Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Uncontrolled Resource Consumption"
+  },
+  "cveIds": [
+    "CVE-2026-123865"
+  ],
+  "teamHandle": "nodejs",
+  "teamName": "Node.js",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4131267",
+  "vulnerabilityInformation": "A flaw in Node.js HTTP/2 handling was identified, in which HTTP/2 sessions failed to clean up when a protocol error was triggered during connection shutdown. The issue affected Node.js 22.x, 24.x, and 26.x.",
+  "fetchedAt": "2026-12-13T20:40:55.234207+00:00"
+}

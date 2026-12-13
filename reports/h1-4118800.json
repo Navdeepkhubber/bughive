@@ -1,0 +1,17 @@
+{
+  "h1Id": 4118800,
+  "title": "CampTix \"require login\" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-10T14:36:53.474Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Authentication - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "wordpress",
+  "teamName": "WordPress",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4118800",
+  "vulnerabilityInformation": "A requirement that WordCamp ticketing sites present a WordPress.org login before checkout was bypassed in the CampTix plugin. The login gate reads the action parameter from the request body, while CampTix reads it from the URL query string. This mismatch allowed anonymous visitors to complete ticket checkout by overriding the action parameter in the POST body. The vulnerability was confirmed by reproducing the bypass in a local lab environment, while live sites were only checked for the gate-override response and no tickets were created.",
+  "fetchedAt": "2026-12-13T20:40:55.234482+00:00"
+}

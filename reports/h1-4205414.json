@@ -1,0 +1,17 @@
+{
+  "h1Id": 4205414,
+  "title": "customers PII leak on \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588.com from sequential IDOR",
+  "severity": "High",
+  "disclosedAt": "2026-12-07T06:47:33.952Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Insecure Direct Object Reference (IDOR)"
+  },
+  "cveIds": [],
+  "teamHandle": "essity",
+  "teamName": "Essity",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4205414",
+  "vulnerabilityInformation": "A sequential IDOR vulnerability was identified on a production domain, where the loadOrder endpoint accepted an orderId parameter without verifying that the requesting user owned the order. By incrementing the orderId value, a low-privilege authenticated user could access other customers' order records, which contained personal information. The issue was reproduced using two test accounts. The recommended remediation includes enforcing server-side ownership checks on every order request and replacing sequential identifiers with unpredictable ones.",
+  "fetchedAt": "2026-12-13T20:40:55.234637+00:00"
+}

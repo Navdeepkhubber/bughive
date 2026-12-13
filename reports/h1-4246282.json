@@ -1,0 +1,17 @@
+{
+  "h1Id": 4246282,
+  "title": "Removed lemlist team member retains API read/write access via JWTs issued before removal",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-08T15:39:26.059Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Insufficient Session Expiration"
+  },
+  "cveIds": [],
+  "teamHandle": "lemlist",
+  "teamName": "lemlist",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4246282",
+  "vulnerabilityInformation": "A vulnerability was reported in which a removed lemlist team member retained API read and write access through JSON Web Tokens (JWTs) issued before their removal. The issue was reported as a result of JWTs not being invalidated upon team member removal.",
+  "fetchedAt": "2026-12-13T20:40:55.234587+00:00"
+}

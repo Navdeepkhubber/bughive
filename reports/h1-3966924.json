@@ -1,0 +1,19 @@
+{
+  "h1Id": 3966924,
+  "title": "Proxy credentials disclosed in ERR_PROXY_INVALID_CONFIG error messages (incomplete fix for CVE-2026-48615)",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-12T11:25:53.165Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Information Exposure Through an Error Message"
+  },
+  "cveIds": [
+    "CVE-2026-123871"
+  ],
+  "teamHandle": "nodejs",
+  "teamName": "Node.js",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3966924",
+  "vulnerabilityInformation": "An incomplete fix for CVE-2026-48615 was identified in Node.js. Proxy credentials embedded in the proxy URL were disclosed through ERR_PROXY_INVALID_CONFIG error messages, where they could be captured by logs, diagnostics, or other error consumers. The issue affected Node.js 22.x, 24.x, and 26.x.",
+  "fetchedAt": "2026-12-13T20:40:55.234051+00:00"
+}

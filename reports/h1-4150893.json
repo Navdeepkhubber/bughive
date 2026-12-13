@@ -1,0 +1,19 @@
+{
+  "h1Id": 4150893,
+  "title": "HTTP/2: remote abort, `CHECK_EQ(current_nghttp2_memory_, 0)` in `~Http2Session()`",
+  "severity": "High",
+  "disclosedAt": "2026-12-12T11:25:11.252Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Reachable Assertion"
+  },
+  "cveIds": [
+    "CVE-2026-123863"
+  ],
+  "teamHandle": "nodejs",
+  "teamName": "Node.js",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4150893",
+  "vulnerabilityInformation": "A remote abort vulnerability was identified in the HTTP/2 handling of Node.js, triggered by a failed check, CHECK_EQ(current_nghttp2_memory_, 0), in the Http2Session destructor. Repeated triggering of this condition could be used to cause denial of service. The issue was reported to affect Node.js 22.x, 24.x, and 26.x.",
+  "fetchedAt": "2026-12-13T20:40:55.234311+00:00"
+}

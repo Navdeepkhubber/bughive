@@ -1,0 +1,19 @@
+{
+  "h1Id": 3989292,
+  "title": "Apollo Upload Server Misconfiguration: CVE-2021-39880 Single-Request DoS via Sparse Array Allocation + Unhandled Exception Crash + Internal Info Leak",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-11T05:22:25.333Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Uncontrolled Resource Consumption"
+  },
+  "cveIds": [
+    "CVE-2021-39880"
+  ],
+  "teamHandle": "security",
+  "teamName": "HackerOne",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3989292",
+  "vulnerabilityInformation": "A GraphQL endpoint running the apollo_upload_server gem without strict_mode enabled was found to be vulnerable to CVE-2021-39880. Unauthenticated sparse array allocation via the multipart map field caused a significant response time increase, while a deep map path triggered unhandled 500 errors, and type coercion errors exposed internal class names, memory addresses, and file metadata. Remediation included enabling strict_mode, adding a nil-guard to the map path resolver, and sanitizing error responses.",
+  "fetchedAt": "2026-12-13T20:40:55.234430+00:00"
+}

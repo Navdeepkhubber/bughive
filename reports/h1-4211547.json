@@ -1,0 +1,17 @@
+{
+  "h1Id": 4211547,
+  "title": "37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redirect_uri fragment (2FA bypassed)",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-13T17:27:22.196Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "basecamp",
+  "teamName": "Basecamp",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4211547",
+  "vulnerabilityInformation": "A vulnerability was reported in the 37signals ID sign-in flow on Launchpad. The authentication endpoint placed the identity signature used for session creation inside the URL fragment of the redirect, rather than in the query string. Because browsers retain fragments across redirects, the signature could be captured by a page on a different origin. Replaying the captured signature created a Launchpad session for the victim, granting access to account settings, including the ability to change the email address and reset the password. Two-factor authentication did not prevent exploitation, since the signature was issued after the second factor was verified. The attacker needed only a free account to carry out the chain.",
+  "fetchedAt": "2026-12-13T20:40:55.233631+00:00"
+}
