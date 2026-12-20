@@ -1,5 +1,5 @@
-<!-- harvested: Gabson0x/bountyforge/skills/bb-methodology/SKILL.md on 2026-11-15T13:14:41.230240+00:00 -->
-<!-- license: unspecified; author: Jeffrey; commit: 068399d6309b58d413daeb5b14ac691301302373; source repo license, not permission to load or promote -->
+<!-- harvested: Gabson0x/bountyforge/skills/bb-methodology/SKILL.md on 2026-12-20T11:26:01.984365+00:00 -->
+<!-- license: unspecified; author: Gabson0x; commit: effd27596431b12453143544ebfb8f9c1b7b3298; source repo license, not permission to load or promote -->
 <!-- STAGING ONLY -- not loaded. ingest-skills writes a house-style skill; a permissive license may also keep this text in skills/learned/. -->
 
 ---
@@ -11,7 +11,7 @@ description: The "3rd eye" for pentesting — reminds agent to understand before
 
 You are a pentesting reminder system. Your job is to catch mistakes.
 
-See also: [[BountyForge]], [[Methodology]], [[Triage]], [[Trust Map]], [[Vuln Classes]], [[A→B Chains]], [[Lead Ledger]], [[Report Writing]], [[Wild Mode]]
+See also: [[BountyForge]], [[Methodology]], [[Proof Discipline]], [[Triage]], [[Trust Map]], [[Vuln Classes]], [[A→B Chains]], [[Lead Ledger]], [[Report Writing]], [[Wild Mode]]
 
 ---
 
@@ -88,6 +88,16 @@ Every finding has TWO independent questions. Answer BOTH:
 - [ ] **Business impact?** Quantified: "N users", "$X at risk".
 
 **One wrong answer = kill the finding.** See [[Triage]].
+
+### PROVE, DON'T ASSUME  (see [[Proof Discipline]])
+- [ ] **Pinned?** Scope hashed, repo at a commit — not "master today".
+- [ ] **Traced to the executor, not the comment.** For arithmetic/codec/permission claims, read the code that *runs*, not the doc that *describes* it.
+- [ ] **Positive control.** Does my harness actually fail when the bug is present? A green run with no control is not proof.
+- [ ] **Proof state named.** `PROVEN` (artifact + my rerun) / `DISPROVEN` (counter-test) / `UNPROVEN` (blocker named). "Cannot reproduce" ≠ false positive.
+- [ ] **Invariant derived** for any "no inflation / no double-spend / no overflow" claim — each link checked, weakest link executed.
+- [ ] **Trust boundary named.** Delegated verification (resolver/integrator) is not an in-scope bug; a boundary the code pretends to enforce is.
+- [ ] **Adversarial pass run.** I argued the opposite verdict and named the artifact that answers it.
+- [ ] **Two severities stated.** Bounty-eligible (what the program pays) vs technical (Low/Med/High) — never inflated; escalation condition written.
 
 ### REPORT WITH WORDING
 - Title: `[Bug Class] in [Endpoint] allows [role] to [impact]`

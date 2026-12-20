@@ -1,5 +1,5 @@
 <!-- harvested: Gabson0x/bountyforge/skills/web3/web3-grep-arsenal/SKILL.md on 2026-11-15T13:14:41.230240+00:00 -->
-<!-- license: unspecified; author: Jeffrey; commit: 068399d6309b58d413daeb5b14ac691301302373; source repo license, not permission to load or promote -->
+<!-- license: unspecified; author: Gabson0x; commit: effd27596431b12453143544ebfb8f9c1b7b3298; source repo license, not permission to load or promote -->
 <!-- STAGING ONLY -- not loaded. ingest-skills writes a house-style skill; a permissive license may also keep this text in skills/learned/. -->
 
 ---
