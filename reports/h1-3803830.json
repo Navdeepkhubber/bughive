@@ -1,0 +1,17 @@
+{
+  "h1Id": 3803830,
+  "title": "DNS rebinding in Discourse MCP allows use of server-held Discourse API privileges",
+  "severity": "Critical",
+  "disclosedAt": "2026-12-20T10:20:07.027Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Authentication - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "discourse",
+  "teamName": "Discourse",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3803830",
+  "vulnerabilityInformation": "A DNS rebinding flaw was identified in the Discourse MCP HTTP transport (version 0.2.8). The HTTP endpoint accepted unauthenticated requests and did not validate the Host or Origin headers, and it listened on all interfaces by default. A remote website could therefore reach a locally running MCP instance and invoke its tools using the Discourse API credentials configured on that server. Admin-level actions, such as creating user accounts, were confirmed to be executable this way. The reported fix binds the transport to localhost by default, requires an explicit host for broader binding, validates Host and Origin headers, and enforces MCP caller authentication.",
+  "fetchedAt": "2026-12-20T11:25:49.488354+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "h1Id": 4266784,
+  "title": "Stored one-click XSS via Mermaid/jquery-ujs and CSP-allowed Marketo JSONP callback",
+  "severity": "High",
+  "disclosedAt": "2026-12-15T17:31:40.682Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Cross-site Scripting (XSS) - Stored"
+  },
+  "cveIds": [],
+  "teamHandle": "security",
+  "teamName": "HackerOne",
+  "bountyAmount": 7000,
+  "reportUrl": "https://hackerone.com/reports/4266784",
+  "vulnerabilityInformation": "A stored one-click cross-site scripting vulnerability was identified in HackerOne's Mermaid diagram rendering. A flaw in input filtering allowed escaped HTML to pass into diagram labels, and the output sanitizer failed to remove a button element with data attributes. These attributes were processed by jquery-ujs, which could load a cross-origin script. A Content Security Policy wildcard for a third-party domain, which exposed a reflective JSONP endpoint, allowed that script to execute. The script ran in the victim's session and was limited to that user's permissions. The issue was fixed by hardening the rendering pipeline, adding a cross-origin guard to jquery-ujs, and narrowing the Content Security Policy.",
+  "fetchedAt": "2026-12-20T11:25:49.490736+00:00"
+}

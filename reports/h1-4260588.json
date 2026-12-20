@@ -1,0 +1,19 @@
+{
+  "h1Id": 4260588,
+  "title": "Report scope field lists all agencies' websites to advertiser users",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-16T11:23:09.537Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Information Disclosure"
+  },
+  "cveIds": [
+    "CVE-2026-93704"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4260588",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-12-20T11:25:49.489826+00:00"
+}

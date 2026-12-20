@@ -1,0 +1,17 @@
+{
+  "h1Id": 4145567,
+  "title": "Project backup revision option injection enables remote code execution as the Weblate service user",
+  "severity": "Critical",
+  "disclosedAt": "2026-12-19T09:22:40.462Z",
+  "weakness": null,
+  "cwe": {
+    "id": "OS Command Injection"
+  },
+  "cveIds": [],
+  "teamHandle": "weblate",
+  "teamName": "Weblate",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4145567",
+  "vulnerabilityInformation": "A remote code execution vulnerability was identified in Weblate's project backup import feature. An authenticated user with project creation rights could upload a crafted backup in which the local revision field began with a Git option, causing the value to be passed unvalidated to a git log command. This allowed arbitrary file writes, including overwriting the generated SSH wrapper script, which was then executed to run commands as the Weblate service account. The issue was addressed by adding an end-of-options marker and validating revision identifiers.",
+  "fetchedAt": "2026-12-20T11:25:49.488687+00:00"
+}

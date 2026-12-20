@@ -1,0 +1,19 @@
+{
+  "h1Id": 4275437,
+  "title": "Cross-agency entity moves through automatic account switching",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-16T11:23:26.448Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [
+    "CVE-2026-93706"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4275437",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-12-20T11:25:49.489666+00:00"
+}

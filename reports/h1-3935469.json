@@ -1,0 +1,19 @@
+{
+  "h1Id": 3935469,
+  "title": "OpenEXR heap overwrite in video poster worker",
+  "severity": "High",
+  "disclosedAt": "2026-12-15T05:55:50.537Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Heap Overflow"
+  },
+  "cveIds": [
+    "CVE-2025-59732"
+  ],
+  "teamHandle": "basecamp",
+  "teamName": "Basecamp",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3935469",
+  "vulnerabilityInformation": "A heap buffer overflow in FFmpeg's OpenEXR decoder (CVE-2025-59732) was reachable through a video poster worker that processed uploaded MOV files containing malformed OpenEXR frames. The vulnerability was mitigated by restricting FFmpeg to only the codecs and formats expected from uploaded video, excluding OpenEXR. Fizzy was not affected because its FFmpeg build includes the upstream fix.",
+  "fetchedAt": "2026-12-20T11:25:49.490871+00:00"
+}

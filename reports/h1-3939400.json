@@ -1,0 +1,17 @@
+{
+  "h1Id": 3939400,
+  "title": "HEY PDF preview reaches Type3 glyph heap overwrite",
+  "severity": "High",
+  "disclosedAt": "2026-12-18T18:46:06.874Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Heap Overflow"
+  },
+  "cveIds": [],
+  "teamHandle": "basecamp",
+  "teamName": "Basecamp",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3939400",
+  "vulnerabilityInformation": "A memory-safety bug in the MuPDF cache for Type3 font glyphs allowed a crafted PDF to write past the end of a buffer during HEY's attachment previews. The affected renderer was patched and the related findings in this preview path were resolved in the same update.",
+  "fetchedAt": "2026-12-20T11:25:49.489178+00:00"
+}

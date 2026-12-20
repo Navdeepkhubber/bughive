@@ -1,0 +1,17 @@
+{
+  "h1Id": 3957761,
+  "title": "Avatar upload reaches libwmf command-execution primitive",
+  "severity": "High",
+  "disclosedAt": "2026-12-19T07:27:57.316Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Use After Free"
+  },
+  "cveIds": [],
+  "teamHandle": "basecamp",
+  "teamName": "Basecamp",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3957761",
+  "vulnerabilityInformation": "A stale selected brush pointer in libwmf was exploited through a crafted WMF file uploaded as an avatar image. Deleting a selected brush left the drawing context pointing at a reused object slot, which led to type confusion. The malformed file was processed by the avatar conversion pipeline, enabling controlled heap reclamation and command execution in the converter process during testing. A harmless proof-of-concept was used to confirm the stale-selector behavior on a live service.",
+  "fetchedAt": "2026-12-20T11:25:49.489019+00:00"
+}

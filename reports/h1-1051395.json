@@ -1,0 +1,17 @@
+{
+  "h1Id": 1051395,
+  "title": "Reflected XSS in ImpressCMS 1.4.1",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-13T21:54:41.881Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Cross-site Scripting (XSS) - Reflected"
+  },
+  "cveIds": [],
+  "teamHandle": "impresscms",
+  "teamName": "ImpressCMS",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/1051395",
+  "vulnerabilityInformation": "A reflected cross-site scripting (XSS) vulnerability was identified in ImpressCMS version 1.4.1 within the user.php page. The value of the icms_user cookie is reflected into the HTML response without proper sanitization, allowing injected script content to be executed in the victim's browser.",
+  "fetchedAt": "2026-12-20T11:25:49.491124+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "h1Id": 4213266,
+  "title": "Transifex reference resolution re-walks the section tree per substitution: ~49 s CPU per authenticated request from a single 1 MiB `.tx/config`",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-18T08:35:23.572Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Uncontrolled Resource Consumption"
+  },
+  "cveIds": [],
+  "teamHandle": "weblate",
+  "teamName": "Weblate",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4213266",
+  "vulnerabilityInformation": "A denial-of-service vulnerability was reported in the Transifex configuration parser within translation-finder's discovery module (introduced in unreleased main, not in any release). The _resolve() and _lookup() functions repeatedly re-walk dotted section ancestors for each reference substitution, causing a single ~1 MiB .tx/config to consume roughly 49 seconds of CPU per authenticated request in Weblate's component creation workflow. Existing file size, line length, and candidate count limits did not prevent the excessive processing. Suggested fixes included memoizing the lookup, capping resolution steps, and charging the budget per resolution step.",
+  "fetchedAt": "2026-12-20T11:25:49.489330+00:00"
+}

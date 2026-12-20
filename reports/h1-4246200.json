@@ -1,0 +1,19 @@
+{
+  "h1Id": 4246200,
+  "title": "XML injection in VAST delivery of Inline Network Video Ad banners",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-16T11:19:51.953Z",
+  "weakness": null,
+  "cwe": {
+    "id": "XML Injection"
+  },
+  "cveIds": [
+    "CVE-2026-138271"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4246200",
+  "vulnerabilityInformation": "A CDATA injection flaw was found in the VAST wrapper generated for Inline Network Video Ad banners in Revive Adserver. The Ad Network VAST URL was placed inside a CDATA section without escaping CDATA terminators, allowing an advertiser to inject elements into the served VAST response. This was an incomplete fix for CVE-2026-133206. The issue was resolved by splitting CDATA terminators in the affected URL and impression tracker fields.",
+  "fetchedAt": "2026-12-20T11:25:49.490424+00:00"
+}

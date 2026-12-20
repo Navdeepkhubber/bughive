@@ -1,0 +1,19 @@
+{
+  "h1Id": 4264891,
+  "title": "Zone deletion and banner activation permissions not enforced in the API",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-16T11:21:28.915Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [
+    "CVE-2026-93705"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4264891",
+  "vulnerabilityInformation": "A vulnerability was found in the Revive Adserver API where zone deletion and banner activation or deactivation permissions were not enforced. Website and advertiser users could perform these actions despite having permissions denied, affecting only objects within their own account. The API now enforces these permissions consistently with the administration interface.",
+  "fetchedAt": "2026-12-20T11:25:49.490279+00:00"
+}

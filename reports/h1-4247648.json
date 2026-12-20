@@ -1,0 +1,19 @@
+{
+  "h1Id": 4247648,
+  "title": "Cross-agency tracker access and takeover through tracker-edit.php",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-16T11:22:20.475Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Insecure Direct Object Reference (IDOR)"
+  },
+  "cveIds": [
+    "CVE-2026-138272"
+  ],
+  "teamHandle": "revive_adserver",
+  "teamName": "Revive Adserver",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4247648",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-12-20T11:25:49.490127+00:00"
+}

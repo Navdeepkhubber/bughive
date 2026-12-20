@@ -1,0 +1,19 @@
+{
+  "h1Id": 3934748,
+  "title": "MagicYUV heap overwrite in video analyzer (Very likely RCE)",
+  "severity": "High",
+  "disclosedAt": "2026-12-15T05:54:59.347Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Classic Buffer Overflow"
+  },
+  "cveIds": [
+    "CVE-2026-8461"
+  ],
+  "teamHandle": "basecamp",
+  "teamName": "Basecamp",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3934748",
+  "vulnerabilityInformation": "A malformed MagicYUV video could be uploaded by a project member and passed to FFmpeg's MagicYUV decoder, which is affected by CVE-2026-8461, a heap buffer overflow. Our fix restricted FFmpeg to the codecs and formats expected from uploaded video, excluding MagicYUV, for Basecamp, Basecamp 2 and HEY. Fizzy's FFmpeg build already includes the upstream fix.",
+  "fetchedAt": "2026-12-20T11:25:49.491002+00:00"
+}

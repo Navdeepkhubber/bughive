@@ -1,0 +1,17 @@
+{
+  "h1Id": 3909099,
+  "title": "MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthorized Restricted Forums",
+  "severity": "High",
+  "disclosedAt": "2026-12-19T08:23:30.473Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "phpbb",
+  "teamName": "phpBB",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3909099",
+  "vulnerabilityInformation": "A vulnerability was identified in the phpBB Moderator Control Panel (mcp.php) that allowed a forum-scoped moderator to read topics and posts in restricted forums they had no read permission for. The authorization check was based on the post ID supplied in the request, while the topic content displayed was determined by a separately supplied topic ID that was never validated against the post's forum. Mixing a post ID from a moderated forum with a topic ID from a restricted forum bypassed access controls. The reported fix was to validate that the requested topic's forum is readable by the user before rendering its content, which was reported as blocking the disclosure in testing.",
+  "fetchedAt": "2026-12-20T11:25:49.488866+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "h1Id": 4166876,
+  "title": "CSRF Protection Bypass Allows Bulk Mailbox Purge via Tokenless GET Requests in Roundcube 1.7.5",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-16T09:11:52.303Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Cross-Site Request Forgery (CSRF)"
+  },
+  "cveIds": [],
+  "teamHandle": "nextcloud",
+  "teamName": "Nextcloud",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4166876",
+  "vulnerabilityInformation": "A CSRF protection bypass in Roundcube Webmail 1.7.5 was identified. The folder_purge action was processed without a valid CSRF token when the request had an empty POST body, because the request validation skipped empty POST requests and the purge handler read the source mailbox only from POST data. The current folder set from the query string was therefore used, causing all messages in the targeted mailbox to be moved to Trash via a crafted cross-origin request.",
+  "fetchedAt": "2026-12-20T11:25:49.490586+00:00"
+}

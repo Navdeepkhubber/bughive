@@ -1,0 +1,17 @@
+{
+  "h1Id": 4203838,
+  "title": "Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org",
+  "severity": "High",
+  "disclosedAt": "2026-12-17T14:23:39.810Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Cross-site Scripting (XSS) - Stored"
+  },
+  "cveIds": [],
+  "teamHandle": "wordpress",
+  "teamName": "WordPress",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4203838",
+  "vulnerabilityInformation": "A stored cross-site scripting (XSS) vulnerability was identified in the thumbnail proxy endpoint of the Openverse API. The endpoint returned SVG files from upstream providers with their original content and Content-Type headers, without sanitization or protective headers. An attacker could have a crafted SVG indexed by an open provider, which would then execute JavaScript on the API origin when a thumbnail URL was accessed. The issue was reproduced in a local environment, and the report recommended serving sanitized or rasterized thumbnails and adding strict outbound URL validation.",
+  "fetchedAt": "2026-12-20T11:25:49.489507+00:00"
+}
