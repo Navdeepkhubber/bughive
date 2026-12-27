@@ -1,0 +1,15 @@
+{
+  "h1Id": 4336400,
+  "title": "CONNECT tunnel reused across different custom `Proxy-Authorization` headers",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-21T14:23:07.710Z",
+  "weakness": null,
+  "cwe": null,
+  "cveIds": [],
+  "teamHandle": "curl",
+  "teamName": "curl",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4336400",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-12-27T12:25:49.287270+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "h1Id": 4195623,
+  "title": "Secrets API derives root-key wrapping key from a public translated phrase on localized 7.2 installs (incomplete fix of PR #15148 after commit `9d9043c",
+  "severity": "Critical",
+  "disclosedAt": "2026-12-23T20:01:13.806Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Use of Hard-coded Cryptographic Key"
+  },
+  "cveIds": [],
+  "teamHandle": "wordpress",
+  "teamName": "WordPress",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4195623",
+  "vulnerabilityInformation": "A vulnerability was identified in the WordPress 7.2 Secrets API, affecting installations that use a non-English locale and that were rotated using the documented salt-rotation process while leaving the WP_SECRETS_KEY constant at its translated placeholder value. Because the placeholder check only rejected the English literal and salt matches, the key used to wrap the Secrets API root key was derived from a publicly known translated phrase. This allowed the root key to be recovered from database contents, which in turn exposed secrets stored through the API.",
+  "fetchedAt": "2026-12-27T12:25:49.287062+00:00"
+}

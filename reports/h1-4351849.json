@@ -1,0 +1,17 @@
+{
+  "h1Id": 4351849,
+  "title": "SPNEGO fails open on NTLM restriction errors, leaking NTLM tokens when NTLM is disallowed",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-25T22:08:43.007Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Authentication - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "curl",
+  "teamName": "curl",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4351849",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-12-27T12:25:49.286579+00:00"
+}

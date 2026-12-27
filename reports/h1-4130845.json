@@ -1,0 +1,17 @@
+{
+  "h1Id": 4130845,
+  "title": "One-Click Privacy Pro Account Takeover via Pending-Navigation Bridge Confusion in DuckDuckGo Android",
+  "severity": "High",
+  "disclosedAt": "2026-12-24T11:36:28.030Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "duckduckgo",
+  "teamName": "DuckDuckGo",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4130845",
+  "vulnerabilityInformation": "A pending-navigation race in DuckDuckGo Android's JavaScript messaging bridge allowed an attacker-controlled page to receive a signed-in user's Privacy Pro bearer token. The bridge checked the allowlist against the WebView's current URL rather than the sending document's origin, so during a top-level navigation to an allowlisted DuckDuckGo domain, the attacker's page could call sensitive subscription methods and receive the response. Duck.ai Sync tokens were similarly exposed when that feature was enabled.",
+  "fetchedAt": "2026-12-27T12:25:49.287016+00:00"
+}

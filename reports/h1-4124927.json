@@ -1,0 +1,17 @@
+{
+  "h1Id": 4124927,
+  "title": "Nextcloud DAV pagination token replays cached resource properties across authenticated users",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-23T18:05:05.453Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Business Logic Errors"
+  },
+  "cveIds": [],
+  "teamHandle": "nextcloud",
+  "teamName": "Nextcloud",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4124927",
+  "vulnerabilityInformation": "A flaw in Nextcloud Server's WebDAV pagination allowed cached results to be accessed by a user other than the one who requested them. Cached pages were not bound to the requesting user, so another authenticated user could retrieve them using the original request's token and exact URL within one hour. This was resolved by binding cached pagination results to the requesting user in Nextcloud Server 33.0.11, 34.0.6, and 35.0.3, and in Nextcloud Enterprise 31.0.14.13, 32.0.15.5, 33.0.11, 34.0.6, and 35.0.3.",
+  "fetchedAt": "2026-12-27T12:25:49.287182+00:00"
+}

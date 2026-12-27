@@ -1,0 +1,17 @@
+{
+  "h1Id": 4139495,
+  "title": "Second-factor bypass: a Basic-auth login name with a trailing NUL byte skips the 2FA gate (WebDAV and OCS)",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-21T11:18:29.782Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Authentication - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "nextcloud",
+  "teamName": "Nextcloud",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4139495",
+  "vulnerabilityInformation": "A second-factor authentication bypass was identified in Nextcloud's WebDAV and OCS endpoints. A Basic-auth login name containing a trailing NUL byte was shown to skip the two-factor authentication check.",
+  "fetchedAt": "2026-12-27T12:25:49.287310+00:00"
+}

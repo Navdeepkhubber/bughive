@@ -1,0 +1,17 @@
+{
+  "h1Id": 3682095,
+  "title": "OTP and Identity Verification Bypass via Direct API Request in Registration Flow",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-24T18:25:38.331Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Authentication - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "coinmate",
+  "teamName": "CoinMate.io",
+  "bountyAmount": 50,
+  "reportUrl": "https://hackerone.com/reports/3682095",
+  "vulnerabilityInformation": "A business logic flaw in the registration flow of coinmate.io was identified, where phone number (OTP) and identity verification steps were bypassed. An empty POST request sent directly to a backend endpoint caused the server to mark these verification steps as completed without validating any provided data. Verification was also bypassed for phone numbers belonging to other registered users. The issue was attributed to reliance on client-side enforcement of critical verification controls.",
+  "fetchedAt": "2026-12-27T12:25:49.286964+00:00"
+}

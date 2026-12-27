@@ -1,0 +1,17 @@
+{
+  "h1Id": 4351918,
+  "title": "\u2022 FTP wildcard parser allows Windows path traversal via backslashes and drive letters in LIST filenames",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-25T22:08:34.541Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Path Traversal"
+  },
+  "cveIds": [],
+  "teamHandle": "curl",
+  "teamName": "curl",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4351918",
+  "vulnerabilityInformation": null,
+  "fetchedAt": "2026-12-27T12:25:49.286835+00:00"
+}

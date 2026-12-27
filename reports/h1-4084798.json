@@ -1,0 +1,17 @@
+{
+  "h1Id": 4084798,
+  "title": "Mariadb Connector Nodejs - SQL injection in Pool.escape() when the session uses NO_BACKSLASH_ESCAPES ",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-23T11:39:27.957Z",
+  "weakness": null,
+  "cwe": {
+    "id": "SQL Injection"
+  },
+  "cveIds": [],
+  "teamHandle": "mariadb",
+  "teamName": "MariaDB",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4084798",
+  "vulnerabilityInformation": "A SQL injection vulnerability was identified in the Pool.escape() method of the mariadb-connector-nodejs package (version 3.5.4). When a session ran with NO_BACKSLASH_ESCAPES and the connection pool had no idle connections, the escaping logic was incorrectly applied, causing quotes in input values to be left unescaped. This was demonstrated to allow attacker-supplied input to alter the structure of SQL statements, returning unintended rows. The issue was linked to an incomplete earlier fix (CONJS-368/GHSA-r3rv-jm3r-62q2) and affected only applications using the pool-level escape() helper.",
+  "fetchedAt": "2026-12-27T12:25:49.287230+00:00"
+}

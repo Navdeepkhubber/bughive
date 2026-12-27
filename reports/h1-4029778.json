@@ -1,0 +1,17 @@
+{
+  "h1Id": 4029778,
+  "title": "Mail delegation: a delegate can send mail from aliases of the owner's non-delegated accounts (aliasId is never validated)",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-23T18:05:46.130Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Access Control - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "nextcloud",
+  "teamName": "Nextcloud",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/4029778",
+  "vulnerabilityInformation": "A flaw in the Mail app allowed a delegated user to send messages from aliases belonging to the owner's accounts that were not delegated to them, because the alias was validated against the owner rather than the sending account. Reading those other accounts was not possible. The sender alias is now only accepted when it belongs to the account the message is sent from. Fixed in Mail 5.13.2.",
+  "fetchedAt": "2026-12-27T12:25:49.287142+00:00"
+}

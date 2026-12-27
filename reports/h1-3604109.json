@@ -1,0 +1,17 @@
+{
+  "h1Id": 3604109,
+  "title": "Improper Authorization in Handler for Custom URL Scheme",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-23T18:06:00.871Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Open Redirect"
+  },
+  "cveIds": [],
+  "teamHandle": "nextcloud",
+  "teamName": "Nextcloud",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3604109",
+  "vulnerabilityInformation": "A custom URL scheme handler in the Nextcloud Android app accepted nc://login/ links from websites and other apps and added the account they contained without user confirmation. Because of this, a crafted link could redirect uploaded files to a server controlled by an attacker. The app now requires the user to confirm the account and server in a dialog before logging in from a link or QR code. Fixed in version 34.1.0.",
+  "fetchedAt": "2026-12-27T12:25:49.287103+00:00"
+}

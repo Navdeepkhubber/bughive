@@ -1,0 +1,17 @@
+{
+  "h1Id": 3909875,
+  "title": "API Key Masking",
+  "severity": "Medium",
+  "disclosedAt": "2026-12-21T07:10:28.088Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Insufficiently Protected Credentials"
+  },
+  "cveIds": [],
+  "teamHandle": "wordpress",
+  "teamName": "WordPress",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/3909875",
+  "vulnerabilityInformation": "A case-sensitive route comparison in WordPress core's connector settings filter (wp-includes/connectors.php) caused API key masking on the GET /wp/v2/settings endpoint to be skipped when the route was requested with differing letter case. The masking filter used an exact string match, while the REST dispatcher routes requests case-insensitively. As a result, registered connector and provider API keys, including the Akismet key used for testing, were returned in full cleartext to an authenticated user with manage_options capability. The same key was properly masked when the correctly cased route was used. The issue was also noted to affect related paths where masking depended on option naming conventions rather than the settings registry.",
+  "fetchedAt": "2026-12-27T12:25:49.287389+00:00"
+}

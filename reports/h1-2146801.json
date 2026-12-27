@@ -1,0 +1,17 @@
+{
+  "h1Id": 2146801,
+  "title": "Improper authentication via shared cryptographic signing key between password reset and login",
+  "severity": "Critical",
+  "disclosedAt": "2026-12-21T10:29:08.454Z",
+  "weakness": null,
+  "cwe": {
+    "id": "Improper Authentication - Generic"
+  },
+  "cveIds": [],
+  "teamHandle": "basecamp",
+  "teamName": "Basecamp",
+  "bountyAmount": null,
+  "reportUrl": "https://hackerone.com/reports/2146801",
+  "vulnerabilityInformation": "An improper authentication flaw was identified in which a shared cryptographic signing key was used for both password reset tokens and session creation. Under specific token-matching conditions, this allowed unauthorized access to user accounts.",
+  "fetchedAt": "2026-12-27T12:25:49.287350+00:00"
+}
