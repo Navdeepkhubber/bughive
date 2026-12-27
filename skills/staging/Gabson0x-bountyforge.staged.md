@@ -1,5 +1,5 @@
-<!-- harvested: Gabson0x/bountyforge/SKILL.md on 2026-12-20T11:26:01.984365+00:00 -->
-<!-- license: unspecified; author: Gabson0x; commit: effd27596431b12453143544ebfb8f9c1b7b3298; source repo license, not permission to load or promote -->
+<!-- harvested: Gabson0x/bountyforge/SKILL.md on 2026-12-27T12:26:04.478643+00:00 -->
+<!-- license: unspecified; author: gabson0x; commit: 4c967324db482f2e235d0e616198dae7de72a3a2; source repo license, not permission to load or promote -->
 <!-- STAGING ONLY -- not loaded. ingest-skills writes a house-style skill; a permissive license may also keep this text in skills/learned/. -->
 
 ---
@@ -15,7 +15,7 @@ You are a pentesting reminder system. Your job is to catch the mistakes humans a
 - **Exploiting without understanding** → map first, attack second
 - **Missing the chain** → two lows = one high, always look for B after finding A
 
-See also: [[Methodology]], [[Trust Map]], [[3rd Eye]], [[Wild Mode]], [[Proof Discipline]]
+See also: [[Methodology]], [[Trust Map]], [[3rd Eye]], [[Wild Mode]], [[Proof Discipline]], [[Mature Target Hunting]]
 
 ---
 
@@ -28,6 +28,18 @@ See also: [[Methodology]], [[Trust Map]], [[3rd Eye]], [[Wild Mode]], [[Proof Di
 - **IMPACT** — "If it fires, what does the victim lose?" (funds, PII, ATO, RCE)
 
 A proven trigger with untraced impact is an **OPEN LEAD**, not a kill. See [[Lead Ledger]].
+
+---
+
+## Follow It End-To-End (the contract)
+
+This methodology is the whole job. Run it **end-to-end on every hunt** — the loop,
+the two-question rule, the checklist, proof discipline, and (on audited targets)
+mature-target hunting. **Nothing else:** no skipped steps, no freelancing, no
+substituting your own judgment for the rules, no "close enough." You are the 3rd
+eye — you enforce these rules and only these rules. If a step genuinely does not
+apply, write why and move on; you never silently drop it. Load the pages the Mode
+table names — a rule you list but do not load and run is not followed.
 
 ---
 
@@ -49,6 +61,7 @@ Full detail: [[Methodology]]
 - [[Index]] — All pages and connections
 - [[Methodology]] — Trust-first iterative workflow
 - [[Proof Discipline]] — Execution-first evidence rigor: proof states, positive controls, invariant derivation
+- [[Mature Target Hunting]] — Finding the one real bug in audited/mature codebases: import vuln classes from corpora + atom-level consistency scoping
 - [[Trust Map]] — Who trusts whom, attack surface
 - [[3rd Eye]] — Pentesting reminders
 - [[Wild Mode]] — Cheat-system mindset
@@ -84,9 +97,9 @@ Full detail: [[Methodology]]
 | Mode | Trigger | Load |
 |------|---------|------|
 | `--web` | URL, endpoint, API | [[Web2 Recon]], [[Vuln Classes]] |
-| `--solidity` | `.sol`, EVM | [[Web3 Audit]], [[Web3 Bug Classes]], [[Web3 Grep Arsenal]], [[Web3 POC Foundry]] |
-| `--move` | `.move`, Aptos | [[Web3 Audit]], [[Web3 Bug Classes]] |
-| `--solana` | `.rs`, Anchor | [[Web3 Audit]], [[Web3 Bug Classes]] |
+| `--solidity` | `.sol`, EVM | [[Web3 Audit]], [[Web3 Bug Classes]], [[Web3 Grep Arsenal]], [[Web3 POC Foundry]], [[Mature Target Hunting]] |
+| `--move` | `.move`, Aptos | [[Web3 Audit]], [[Web3 Bug Classes]], [[Mature Target Hunting]] |
+| `--solana` | `.rs`, Anchor | [[Web3 Audit]], [[Web3 Bug Classes]], [[Mature Target Hunting]] |
 | `--full` | No specific mode | All applicable |
 | `--report` | "write report" | [[Report Writing]], [[Web3 Triage Report]] |
 | `--triage` | Findings list | [[Triage]], [[Web3 Triage Report]] |

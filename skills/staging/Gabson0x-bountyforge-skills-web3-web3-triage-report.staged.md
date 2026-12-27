@@ -1,5 +1,5 @@
 <!-- harvested: Gabson0x/bountyforge/skills/web3/web3-triage-report/SKILL.md on 2026-11-08T12:31:10.340502+00:00 -->
-<!-- license: unspecified; author: Gabson0x; commit: effd27596431b12453143544ebfb8f9c1b7b3298; source repo license, not permission to load or promote -->
+<!-- license: unspecified; author: gabson0x; commit: 4c967324db482f2e235d0e616198dae7de72a3a2; source repo license, not permission to load or promote -->
 <!-- STAGING ONLY -- not loaded. ingest-skills writes a house-style skill; a permissive license may also keep this text in skills/learned/. -->
 
 ---

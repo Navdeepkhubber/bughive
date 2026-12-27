@@ -1,5 +1,5 @@
-<!-- harvested: Gabson0x/bountyforge/skills/bb-methodology/SKILL.md on 2026-12-20T11:26:01.984365+00:00 -->
-<!-- license: unspecified; author: Gabson0x; commit: effd27596431b12453143544ebfb8f9c1b7b3298; source repo license, not permission to load or promote -->
+<!-- harvested: Gabson0x/bountyforge/skills/bb-methodology/SKILL.md on 2026-12-27T12:26:04.478643+00:00 -->
+<!-- license: unspecified; author: gabson0x; commit: 4c967324db482f2e235d0e616198dae7de72a3a2; source repo license, not permission to load or promote -->
 <!-- STAGING ONLY -- not loaded. ingest-skills writes a house-style skill; a permissive license may also keep this text in skills/learned/. -->
 
 ---
@@ -11,7 +11,7 @@ description: The "3rd eye" for pentesting — reminds agent to understand before
 
 You are a pentesting reminder system. Your job is to catch mistakes.
 
-See also: [[BountyForge]], [[Methodology]], [[Proof Discipline]], [[Triage]], [[Trust Map]], [[Vuln Classes]], [[A→B Chains]], [[Lead Ledger]], [[Report Writing]], [[Wild Mode]]
+See also: [[BountyForge]], [[Methodology]], [[Proof Discipline]], [[Mature Target Hunting]], [[Triage]], [[Trust Map]], [[Vuln Classes]], [[A→B Chains]], [[Lead Ledger]], [[Report Writing]], [[Wild Mode]]
 
 ---
 
@@ -61,6 +61,29 @@ Every finding has TWO independent questions. Answer BOTH:
 3. Three verdicts only: FINDING / OPEN LEAD / KILL. See [[Lead Ledger]].
 4. "Below the bar" is not a kill.
 5. Severity estimation never precedes the impact trace.
+
+---
+
+## MATURE / AUDITED TARGETS  (see [[Mature Target Hunting]])
+
+When the target is heavily audited — coverage + fuzzing come back clean and the
+payout bar is High/Critical only — the bug lives in the **gaps**, not the obvious
+paths. Run this before declaring anything "clean":
+
+- [ ] **Imported classes first?** Pulled High/Critical vuln classes for this stack
+      from public corpora/writeups *before* reading code. See `references/attack-vectors/external-pattern-sources.md`.
+- [ ] **Atom-scoped the math?** Every divisor / denominator / accumulator / ratio /
+      cap on the money-or-consensus path checked against the 4 consistency questions:
+      validation (degenerate value?), equality invariant (`A == B` where it must be —
+      e.g. stake-cap == reward-denominator), complexity consistency (O(n²) hiding in a
+      "cheap" op?), bounds/overflow at *realistic* input.
+- [ ] **Fuzzing vs invariants?** Fuzzed the parsers/decoders; *invariant-tested* the
+      accounting (conservation, monotonicity, denominator consistency). Fuzzing will
+      not surface a logic/accounting bug.
+- [ ] **Real harness + isolation?** Metered the real component (no mocks); isolated
+      the root cause to kill the "test artifact" objection.
+- [ ] **Honest grading?** A rigorous "no" is logged as a result; severity from
+      *demonstrated* impact only; never padded. (See [[Proof Discipline]].)
 
 ---
 
