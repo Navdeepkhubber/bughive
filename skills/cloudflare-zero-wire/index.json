@@ -1,7 +1,205 @@
 {
   "feed": "https://radar.cloudflare.com/security/zero-wire/rss",
-  "etag": "\"0f18e8ded2df58fb0f5535ca2924d809\"",
+  "etag": "\"4c87786c5dcf973eb0e52ba882f6f9f9\"",
   "items": [
+    {
+      "slug": "node-js-26-json-parse-memory-corruption",
+      "name": "zero-wire-node-js-26-json-parse-memory-corruption",
+      "title": "Node.js 26 JSON.parse() memory corruption lets remote attackers crash apps or run code",
+      "link": "https://radar.cloudflare.com/zero-wire/node-js-26-json-parse-memory-corruption",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "cves": [],
+      "tags": [
+        {
+          "term": "Memory corruption",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/memory-corruption"
+        },
+        {
+          "term": "Node.js",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/node-js"
+        },
+        {
+          "term": "RCE",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/rce"
+        },
+        {
+          "term": "Runtime",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/runtime"
+        },
+        {
+          "term": "Use-after-free",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/use-after-free"
+        }
+      ]
+    },
+    {
+      "slug": "php-december-2026-security-release",
+      "name": "zero-wire-php-december-2026-security-release",
+      "title": "PHP fixes gb18030 SQL injection and Apache module use-after-free in December 2026 release",
+      "link": "https://radar.cloudflare.com/zero-wire/php-december-2026-security-release",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "cves": [],
+      "tags": [
+        {
+          "term": "PHP",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/php"
+        },
+        {
+          "term": "RCE",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/rce"
+        },
+        {
+          "term": "Runtime",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/runtime"
+        },
+        {
+          "term": "SQL injection",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/sql-injection"
+        },
+        {
+          "term": "Use-after-free",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/use-after-free"
+        }
+      ]
+    },
+    {
+      "slug": "microsoft-iis-forms-authentication-bypass",
+      "name": "zero-wire-microsoft-iis-forms-authentication-bypass",
+      "title": "Exploited Microsoft IIS flaw bypasses access restrictions in ASP.NET Forms authentication apps",
+      "link": "https://radar.cloudflare.com/zero-wire/microsoft-iis-forms-authentication-bypass",
+      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "cves": [],
+      "tags": [
+        {
+          "term": "ASP.NET",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/asp-net"
+        },
+        {
+          "term": "Authentication bypass",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/authentication-bypass"
+        },
+        {
+          "term": "IIS",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/iis"
+        },
+        {
+          "term": "RCE",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/rce"
+        }
+      ]
+    },
+    {
+      "slug": "citrix-netscaler-adc-gateway-memory-flaws",
+      "name": "zero-wire-citrix-netscaler-adc-gateway-memory-flaws",
+      "title": "Citrix NetScaler ADC and Gateway memory flaws could let unauthenticated attackers run code",
+      "link": "https://radar.cloudflare.com/zero-wire/citrix-netscaler-adc-gateway-memory-flaws",
+      "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "cves": [],
+      "tags": [
+        {
+          "term": "Appliance",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/appliance"
+        },
+        {
+          "term": "Gateway",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/gateway"
+        },
+        {
+          "term": "Memory corruption",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/memory-corruption"
+        },
+        {
+          "term": "RCE",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/rce"
+        },
+        {
+          "term": "VPN",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/vpn"
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-apm-vdi-rce",
+      "name": "zero-wire-f5-big-ip-apm-vdi-rce",
+      "title": "F5 BIG-IP APM flaw exploited for unauthenticated code execution when a VDI profile is configured",
+      "link": "https://radar.cloudflare.com/zero-wire/f5-big-ip-apm-vdi-rce",
+      "pubDate": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "cves": [],
+      "tags": [
+        {
+          "term": "Appliance",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/appliance"
+        },
+        {
+          "term": "Gateway",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/gateway"
+        },
+        {
+          "term": "RCE",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/rce"
+        },
+        {
+          "term": "VPN",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/vpn"
+        }
+      ]
+    },
+    {
+      "slug": "iis2bleed-http-sys-over-read",
+      "name": "zero-wire-iis2bleed-http-sys-over-read",
+      "title": "iis2bleed: HTTP.sys over-read leaks IIS web.config and, on some sites, leads to code execution",
+      "link": "https://radar.cloudflare.com/zero-wire/iis2bleed-http-sys-over-read",
+      "pubDate": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "cves": [],
+      "tags": [
+        {
+          "term": "HTTP/2",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/http-2"
+        },
+        {
+          "term": "HTTP/3",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/http-3"
+        },
+        {
+          "term": "IIS",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/iis"
+        },
+        {
+          "term": "RCE",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/rce"
+        },
+        {
+          "term": "Web server",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/web-server"
+        }
+      ]
+    },
+    {
+      "slug": "dotnet-framework-aspnet-iis-rce",
+      "name": "zero-wire-dotnet-framework-aspnet-iis-rce",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code through ASP.NET applications",
+      "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "pubDate": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "cves": [],
+      "tags": [
+        {
+          "term": "ASP.NET",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/asp-net"
+        },
+        {
+          "term": "IIS",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/iis"
+        },
+        {
+          "term": "RCE",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/rce"
+        },
+        {
+          "term": "Web server",
+          "domain": "https://radar.cloudflare.com/zero-wire/tag/web-server"
+        }
+      ]
+    },
     {
       "slug": "php-november-2026-security-release-phpaftershell",
       "name": "zero-wire-php-november-2026-security-release-phpaftershell",
